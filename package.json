@@ -1,0 +1,16 @@
+{
+  "name": "mariale1105-web_project_around_es-c019976550554dcb8130c707ad86648359fe761c",
+  "version": "1.0.0",
+  "description": "es un proyecto de tarjetas interactivas para eliminar lo que no requiero,  y agregar \"me gusta\" en cada una. para agregar nuevas tarjetas agregar modales y pop ups agregar y eliminar tarjetas y elementos que quiero, asi como la edicion de formularios editar los diferentes formularios para poder acceder a los datos de maenra correcta  utilizando las ultimas herramientas.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "devDependencies": {
+    "typescript": "^6.0.3"
+  }
+}
